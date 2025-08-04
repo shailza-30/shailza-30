@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Shailza!
 
-<!--
-**shailza-30/shailza-30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a 2nd-year Engineering student specializing in **Artificial Intelligence & Machine Learning** at **Mumbai University**.  
+💡 I love building simple, smart solutions using code and AI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning:
+- Frontend Web Development (HTML, CSS, JavaScript)
+- SQL & Database Management
+- Android App Development
+- Machine Learning Fundamentals
+
+---
+
+## 📫 Connect With Me:
+- ✉️ Email: shailzadixit30@gmail.com
+
+---
+
+## 🧰 Technologies & Tools
+`Java` • `Python`  • `HTML` • `CSS` • `SQL` • `Git` • `PostgreSQL`
+
+---
+
+## 🧠 Featured Projects
+
+### 💳 Billing App (Java Swing GUI)
+> A desktop-based billing system that allows customers to select items and generates the final bill using Java GUI (Swing).
+
+---
+
+⭐️ *Thanks for visiting my GitHub profile!*
